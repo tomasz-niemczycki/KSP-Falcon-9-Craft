@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    overflow-x: hidden;
+}
+
+nav {
+    height: 150px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+nav img {
+    width: 150px;
+    height: 100px;
+}
+
+.list {
+    width: 800px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.list a {
+    text-decoration: none;
+    color: black;
+    font-size: 25px;
+    text-transform: uppercase;
+}
+
+header {
+    background-color: black;
+    width: 100%;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header h1 {
+    color: #fff;
+    font-style: 20px;
+    text-transform: uppercase;
+}
+
+main {
+    background-color: #fff;
+    width: 100%;
+    height: 450px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+main img {
+    height: 450px;
+    width: 43%;
+}
+
+.info {
+    text-align: center;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.info p {
+    font-weight: 500;
+    font-size: 18px;
+    letter-spacing: 1.1px;
+}
+
+.tips {
+    background-color: #fff;
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.tips h2 {
+    font-size: 30px;
+}
+
+.tips p {
+    letter-spacing: 1.1px;
+}
+
+.gallery img {
+    width: 450px;
+    height: 300px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    row-gap: 20px;
+}
+
+.download {
+    margin-top: 80px;
+    height: 200px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+}
+
+.download h3 {
+    font-size: 35px;
+}
+
+footer {
+    height: 150px;
+    background-color: #000;
+}
